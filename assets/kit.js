@@ -197,9 +197,9 @@
    "kit_phone": "Tel.",
    "kit_board": "Zonanın bardık mamlekettik organdarının bosh orundarı Gubernatordun apparatının portalında da birge jarıyalanat:",
    "kit_nav": "Ministrlik jönündö",
-   "kh1": "Chatkal toolorunda üch ilbirs kameraga tüshtü",
-   "kh2": "Jogorku Besh-Tash jylgasynda eki ilbirs kamerada tirkeldi",
-   "kh3": "Sary-Bulak rayonunun tau-ken sektoruna investitsiya 216,6 million dollarga jetti"
+   "kh1": "Surma kombinatynyn besh jyly: üch jylda budjetke 172 million dollar, Sary-Bulak kaytadan ishke kirishüüdö",
+   "kh2": "Chatkal toolorunda üch ilbirs kameraga tüshtü",
+   "kh3": "Jogorku Besh-Tash jylgasynda eki ilbirs kamerada tirkeldi"
   },
   "ru": {
    "kit_home": "Главная",
@@ -248,9 +248,9 @@
    "kit_phone": "Тел.",
    "kit_board": "Вакансии всех государственных органов Зоны также публикуются вместе на портале Аппарата губернатора:",
    "kit_nav": "О министерстве",
-   "kh1": "Камеры станции «Илбирс» зафиксировали трёх снежных барсов в Чаткальском нагорье",
-   "kh2": "В верховьях Беш-Таша фотоловушки зафиксировали двух снежных барсов впервые за десятилетия",
-   "kh3": "Инвестиции в горнодобывающий сектор района Сары-Булак достигли 216,6 млн долларов США"
+   "kh1": "Пять лет сурьмяного комбината: 172 млн долларов в бюджет за три года, перезапуск в Сары-Булаке идёт",
+   "kh2": "Камеры станции «Илбирс» зафиксировали трёх снежных барсов в Чаткальском нагорье",
+   "kh3": "В верховьях Беш-Таша фотоловушки зафиксировали двух снежных барсов впервые за десятилетия"
   }
  }
 });
